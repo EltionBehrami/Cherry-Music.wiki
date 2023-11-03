@@ -2,7 +2,7 @@
 
 | Column Name    | Type     | Description                                       |
 |:--------------:|:--------:|---------------------------------------------------|
-| user_id        | bigint   | Unique identifier for each user (not null, unique)|
+| id             | bigint   | Unique identifier for each user (not null, unique)|
 | username       | string   | User's chosen username (not null, unique)         |
 | email          | string   | User's email address (not null, unique)           |
 | password_digest| string   | Hashed and salted password (not null)             |
@@ -12,7 +12,7 @@
 
 | Column Name    | Type     | Description                                |
 |:--------------:|:--------:|--------------------------------------------|
-| song_id        | bigint   | Unique identifier for each song (not null) |
+| id             | bigint   | Unique identifier for each song (not null) |
 | title          | string   | Title of the song (not null)               |
 | artist_id      | bigint   | Artist's unique identifier (not null)     |
 | album_id       | bigint   | Album's unique identifier                 |
@@ -22,7 +22,7 @@
 
 | Column Name    | Type     | Description                                  |
 |:--------------:|:--------:|----------------------------------------------|
-| album_id       | bigint   | Unique identifier for each album (not null) |
+| id             | bigint   | Unique identifier for each album (not null) |
 | title          | string   | Title of the album (not null)                |
 | artist_id      | bigint   | Artist's unique identifier (not null)        |
 
@@ -31,7 +31,7 @@
 
 | Column Name    | Type     | Description                                      |
 |:--------------:|:--------:|--------------------------------------------------|
-| playlist_id    | bigint   | Unique identifier for each playlist (not null)   |
+| id             | bigint   | Unique identifier for each playlist (not null)   |
 | user_id        | bigint   | User who created the playlist (not null)         |
 | title          | string   | Title of the playlist (not null)                 |
 | description    | text     | A brief description of the playlist (not null)   |
@@ -41,7 +41,7 @@
 
 | Column Name    | Type     | Description                                |
 |:--------------:|:--------:|------------------------------------------|
-| like_id        | bigint   | Unique identifier for each like (not null) |
+| id             | bigint   | Unique identifier for each like (not null) |
 | user_id        | bigint   | User who liked the song (not null)        |
 | song_id        | bigint   | Song that was liked (not null)            |
 
@@ -49,7 +49,7 @@
 
 | Column Name    | Type     | Description                                |
 |:--------------:|:--------:|--------------------------------------------|
-| artist_id      | bigint   | Unique identifier for each artist (not null) |
+| id             | bigint   | Unique identifier for each artist (not null) |
 | name           | string   | Name of the artist (not null)               |
 | bio            | string   | Artist's biography or description (not null) |
 
