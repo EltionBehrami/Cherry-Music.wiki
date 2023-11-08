@@ -33,8 +33,6 @@ belongs to: playlist
 belongs to: artist 
 has many: songs 
 
-
-
 ### Playlists Table
 
 | Column Name    | Type     | Description                            |
@@ -54,7 +52,6 @@ has many: songs
 | id             | bigint   | not null                               |
 | user_id        | bigint   | not null                               |
 | song_id        | bigint   | not null                               |
-| artist_id      | bigint   |                                        |
 
 belongs to: user 
 belongs to: song 
