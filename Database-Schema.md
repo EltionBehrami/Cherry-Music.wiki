@@ -69,7 +69,7 @@
 | song_id        | bigint   | not null                               |
 
 * belongs_to :playlist
-* belongs_to :song_id 
+* belongs_to :song 
 
 ### Likes Table
 
