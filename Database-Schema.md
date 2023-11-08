@@ -23,6 +23,13 @@
 belongs to: album 
 belongs to: artist 
 belongs to: playlist 
+## Artists Table
+
+| Column| Type  | Description |
+|-------|-------|-------------|
+| id    | string| not null    |
+| name  | string| not null    |
+| bio   | text  |             |
 
 ### Albums Table
 
