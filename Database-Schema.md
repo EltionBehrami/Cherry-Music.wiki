@@ -20,9 +20,11 @@
 | album_id       | bigint   |                                        |
 | playlist_id    | bigint   |                                        |
 
-belongs to: album 
-belongs to: artist 
-belongs to: playlist 
+* belongs to  :album 
+* belongs to  :artist 
+* belongs to  :playlist 
+
+
 ## Artists Table
 
 | Column Name| Type  | Description |
@@ -31,8 +33,8 @@ belongs to: playlist
 | name       | string| not null    |
 | bio        | text  |             |
 
-*has_many songs 
-*has_many albums 
+* has_many :songs 
+* has_many :albums 
 
 
 ### Albums Table
@@ -43,8 +45,8 @@ belongs to: playlist
 | title          | string   | not null                               |
 | artist_id      | bigint   | not null                               |
 
-belongs to: artist 
-has many: songs 
+* belongs to :artist 
+* has many :songs 
 
 ### Playlists Table
 
@@ -55,8 +57,8 @@ has many: songs
 | title          | string   | not null                               |
 | description    | text     |                                        |
 
-belongs to: user 
-has many: songs 
+* belongs to :user 
+* has many :songs 
 
 ### Playlist Songs Table
 
@@ -66,6 +68,9 @@ has many: songs
 | playlist_id    | bigint   | not null                               |
 | song_id        | bigint   | not null                               |
 
+* belongs_to :playlist
+* belongs_to :song_id 
+
 ### Likes Table
 
 | Column Name    | Type     | Description                            |
@@ -74,7 +79,7 @@ has many: songs
 | user_id        | bigint   | not null                               |
 | song_id        | bigint   | not null                               |
 
-belongs to: user 
-belongs to: song 
+* belongs to  :user 
+* belongs to  :song 
 
 
