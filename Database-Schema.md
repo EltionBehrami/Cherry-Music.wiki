@@ -15,8 +15,12 @@
 | id             | bigint   | not null                               |
 | title          | string   | not null                               |
 | artist_id      | bigint   | not null                               |
-| album_id       | bigint   |                                      |
+| album_id       | bigint   |                                        |
+| playlist_id    | bigint   |                                        |
 
+belongs to: album 
+belongs to: artist 
+belongs to: playlist 
 
 ### Albums Table
 
@@ -25,6 +29,10 @@
 | id             | bigint   | not null                               |
 | title          | string   | not null                               |
 | artist_id      | bigint   | not null                               |
+
+belongs to: artist 
+has many: songs 
+
 
 
 ### Playlists Table
@@ -36,6 +44,8 @@
 | title          | string   | not null                               |
 | description    | text     |                                        |
 
+belongs to: user 
+has many: songs 
 
 ### Likes Table
 
@@ -44,6 +54,10 @@
 | id             | bigint   | not null                               |
 | user_id        | bigint   | not null                               |
 | song_id        | bigint   | not null                               |
+| artist_id      | bigint   |                                        |
+
+belongs to: user 
+belongs to: song 
 
 ### Artist Profile Table
 
