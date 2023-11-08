@@ -52,13 +52,15 @@
         id: 1,
         userId: 13,
         title: "my playlist",
-        description: "...text"
+        description: "...text",
+        songs: []
       },
       2: {
         id: 2,
         userId: 1,
         title: "playlist",
-        description: "... more text"
+        description: "... more text",
+        songs: []
       }
     },
     likes: {
@@ -80,7 +82,7 @@
         bio: "description"
       }
     },
-    playlists: {
+    playlist_songs: {
       1: {
         id: 1,
         songs: []
