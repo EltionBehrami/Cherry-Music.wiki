@@ -25,11 +25,15 @@ belongs to: artist
 belongs to: playlist 
 ## Artists Table
 
-| Column| Type  | Description |
-|-------|-------|-------------|
-| id    | string| not null    |
-| name  | string| not null    |
-| bio   | text  |             |
+| Column Name| Type  | Description |
+|------------|-------|-------------|
+| id         | string| not null    |
+| name       | string| not null    |
+| bio        | text  |             |
+
+*has_many songs 
+*has_many albums 
+
 
 ### Albums Table
 
