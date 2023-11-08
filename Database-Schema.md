@@ -47,6 +47,14 @@ has many: songs
 belongs to: user 
 has many: songs 
 
+### Playlist Songs Table
+
+| Column Name    | Type     | Description                            |
+|:--------------:|:--------:|----------------------------------------|
+| id             | bigint   | not null                               |
+| playlist_id    | bigint   | not null                               |
+| song_id        | bigint   | not null                               |
+
 ### Likes Table
 
 | Column Name    | Type     | Description                            |
@@ -58,17 +66,4 @@ has many: songs
 belongs to: user 
 belongs to: song 
 
-### Artist Profile Table
 
-| Column Name    | Type     | Description                            |
-|:--------------:|:--------:|----------------------------------------|
-| id             | bigint   | not null                               |
-| name           | string   | not null                               |
-| bio            | string   |                                        |
-
-### Playlist Songs Table
-
-| Column Name    | Type     | Description                            |
-|:--------------:|:--------:|----------------------------------------|
-| playlist_id    | bigint   | not null                               |
-| song_id        | bigint   | not null                               |
