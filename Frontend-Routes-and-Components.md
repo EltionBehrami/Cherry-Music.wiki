@@ -1,26 +1,26 @@
 ### / 
 - Splash 
 
-### /artists 
+``/artists``
 - artists page 
 
-### /songs 
+``/songs``
 - songs page 
 
-### /albums 
+``/albums`` 
 - albums page 
 
-### /albums/:albumId
+``/albums/:albumId``
 - album show page 
 
-### /login 
+``/login`` 
 - login modal 
 
-### /signup 
+``/signup`` 
 - signup modal 
 
-### /playlist/playlistId 
+``/playlist/playlistId`` 
 - playlist show page 
 
-### /playlist/new 
+``/playlist/new`` 
 - Create a playlist 
