@@ -1,19 +1,20 @@
+
 * ``/ ``
->   ``Splash`` 
+     *   ``Splash`` 
 * ``/artists``
->  ``ArtistsIndex`` 
+     *  ``ArtistsIndex`` 
 * ``/songs``
->  ``SongsIndex`` 
+     * ``SongsIndex`` 
 * ``/albums`` 
-* * ``AlbumsIndex`` 
+     * ``AlbumsIndex`` 
 * ``/albums/:albumId``
-* * ``AlbumShow`` 
+     *  ``AlbumShow`` 
 * ``/login`` 
-* * ``LoginModal`` 
+     * ``LoginModal`` 
 * ``/signup`` 
-* * ``SignupModal`` 
+     * ``SignupModal`` 
 * ``/playlists``
-* * ``PlaylistIndex``
+     * ``PlaylistIndex``
 * ``/playlist/playlistId`` 
 * * ``PlaylistShow`` 
 * ``/playlist/new`` 
