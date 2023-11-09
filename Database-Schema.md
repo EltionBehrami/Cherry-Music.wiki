@@ -10,7 +10,7 @@
 | password_digest| string   | not null                               |
 | session_token  | string   | not null                               |
 
-``has_one :library``
+* ``has_one :library``
 
 ### Library Table
 
@@ -99,7 +99,7 @@
 | user_id        | bigint   | not null                               |
 | song_id        | bigint   | not null                               |
 
-* ``belongs_to  :user`` 
-* ``belongs_to  :song`` 
+* ``belongs_to :user`` 
+* ``belongs_to :song`` 
 
 
