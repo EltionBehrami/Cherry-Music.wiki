@@ -38,7 +38,8 @@
 
 * belongs to  :album 
 * belongs to  :artist 
-* belongs to  :playlist 
+* belongs to  :playlist
+* belongs to  :library
 
 
 ## Artists Table
@@ -61,6 +62,7 @@
 | title          | string   | not null                               |
 | artist_id      | bigint   | not null                               |
 
+
 * belongs to :artist 
 * has many :songs 
 
@@ -72,9 +74,11 @@
 | user_id        | bigint   | not null                               |
 | title          | string   | not null                               |
 | description    | text     |                                        |
+| library_id     | text     |                                        |
 
 * belongs to :user 
 * has many :songs 
+* belongs_to :library 
 
 ### Playlist Songs Table
 
