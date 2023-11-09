@@ -10,7 +10,7 @@
 | password_digest| string   | not null                               |
 | session_token  | string   | not null                               |
 
-* has_one :library
+``has_one :library``
 
 ### Library Table
 
@@ -19,11 +19,11 @@
 | id             | bigint   | not null                               |
 | user_id        | bigint   | not null                               |
 
-* belongs_to :user 
-* has_many :songs 
-* has_many :artists through: :songs source: :artist 
-* has_many :albums through: :songs source: :album
-* has_many :playlists 
+* ``belongs_to :user`` 
+* ``has_many :songs`` 
+* ``has_many :artists through: :songs source: :artist`` 
+* ``has_many :albums through: :songs source: :album``
+* ``has_many :playlists`` 
 
 ### Songs Table
 
@@ -36,10 +36,10 @@
 | playlist_id    | bigint   |                                        |
 | library_id     | bigint   |                                        |
 
-* belongs to  :album 
-* belongs to  :artist 
-* belongs to  :playlist
-* belongs to  :library
+* ``belongs_to  :album`` 
+* ``belongs_to  :artist`` 
+* ``belongs_to  :playlist``
+* ``belongs_to  :library``
 
 
 ## Artists Table
@@ -50,8 +50,8 @@
 | name       | string| not null    |
 | bio        | text  |             |
 
-* has_many :songs 
-* has_many :albums 
+* ``has_many :songs`` 
+* ``has_many :albums`` 
 
 
 ### Albums Table
@@ -63,8 +63,8 @@
 | artist_id      | bigint   | not null                               |
 
 
-* belongs to :artist 
-* has many :songs 
+* ``belongs_to :artist`` 
+* ``has_many :songs`` 
 
 ### Playlists Table
 
@@ -76,9 +76,9 @@
 | description    | text     |                                        |
 | library_id     | text     |                                        |
 
-* belongs to :user 
-* has many :songs 
-* belongs_to :library 
+* ``belongs_to :user`` 
+* ``has_many :songs`` 
+* ``belongs_to :library`` 
 
 ### Playlist Songs Table
 
@@ -88,8 +88,8 @@
 | playlist_id    | bigint   | not null                               |
 | song_id        | bigint   | not null                               |
 
-* belongs_to :playlist
-* belongs_to :song 
+* ``belongs_to :playlist``
+* ``belongs_to :song`` 
 
 ### Likes Table
 
@@ -99,7 +99,7 @@
 | user_id        | bigint   | not null                               |
 | song_id        | bigint   | not null                               |
 
-* belongs to  :user 
-* belongs to  :song 
+* ``belongs_to  :user`` 
+* ``belongs_to  :song`` 
 
 
