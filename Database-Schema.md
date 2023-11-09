@@ -10,6 +10,21 @@
 | password_digest| string   | not null                               |
 | session_token  | string   | not null                               |
 
+* has_one :library
+
+### Library Table
+
+| Column Name    | Type     | Description                            |
+|:--------------:|:--------:|----------------------------------------|
+| id             | bigint   | not null                               |
+| user_id        | bigint   | not null                               |
+
+belongs_to :user 
+has_many :songs 
+has_many :artists through: :songs source: :artist 
+has_many :albums through: :songs source: :album
+has_many :playlists 
+
 ### Songs Table
 
 | Column Name    | Type     | Description                            |
@@ -19,6 +34,7 @@
 | artist_id      | bigint   | not null                               |
 | album_id       | bigint   |                                        |
 | playlist_id    | bigint   |                                        |
+| library_id     | bigint   |                                        |
 
 * belongs to  :album 
 * belongs to  :artist 
