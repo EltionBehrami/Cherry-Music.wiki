@@ -5,13 +5,10 @@ The Feature List represents the core set of features and functionalities that wi
 ## User Authentication (2-3 days) 
 - Users can create an account or log into their existing accounts.
 - User accounts will store basic information and preferences.
+- Dynamic sign up/login modal, changes based on whether the email exists. 
 
-## Song Search (2 days) 
-- Users can search for songs by various criteria, such as title, artist, genre, or album.
-- Search results will display a list of relevant songs.
-
-## Song Playback (1 day)
-- Users can select a song from the search results and play it.
+## Song Functionalities (2 days) 
+- Users can select a song and play it.
 - Basic playback controls such as play, pause, and volume control will be available.
 
 ## Playlist Creation(2 days) 
@@ -21,4 +18,7 @@ The Feature List represents the core set of features and functionalities that wi
 ## Song Liking (1 day) 
 - Users can like or favorite songs they enjoy.
 - Liked songs will be stored in a user's profile for quick access.
+
+## Adding to library 
+- Users can add songs to their library, which adds the album and artist to the library 
 
