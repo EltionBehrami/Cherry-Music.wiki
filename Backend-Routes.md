@@ -1,29 +1,29 @@
-## ``users ``
+### ``users ``
 
 * POST ``/api/users ``
 
-## ``session``
+### ``session``
 
 * GET ``/api/session``
 * POST ``/api/session``
 * DELETE ``/api/session``
 
-## songs 
+### ``songs`` 
 
 * GET ``/api/songs``
 * GET ``/api/songs/songId``
 
-## albums 
+### ``albums`` 
 
 * GET ``/api/albums`` 
 * GET ``/api/albums/albumId``
 
-## artists 
+### ``artists`` 
 
 * GET ``/api/artists`` 
 * GET ``/api/artists/artistId`` 
 
-## playlists 
+### ``playlists`` 
 
 * GET ``/api/playlists`` 
 * POST ``/api/playlists`` 
