@@ -1,26 +1,29 @@
-``/ ``
-- Splash 
+* ``/ ``
+* *  ``Splash`` 
 
-``/artists``
-- artists page 
+* ``/artists``
+* * ``ArtistsIndex`` 
 
-``/songs``
-- songs page 
+* ``/songs``
+* *``SongsIndex`` 
 
-``/albums`` 
-- albums page 
+* ``/albums`` 
+* *``AlbumsIndex`` 
 
-``/albums/:albumId``
-- album show page 
+* ``/albums/:albumId``
+* *``AlbumShow`` 
 
-``/login`` 
-- login modal 
+* ``/login`` 
+* *``LoginModal`` 
 
-``/signup`` 
-- signup modal 
+* ``/signup`` 
+* *``SignupModal`` 
 
-``/playlist/playlistId`` 
-- playlist show page 
+* ``/playlists``
+* * ``PlaylistIndex``
 
-``/playlist/new`` 
-- Create a playlist 
+* ``/playlist/playlistId`` 
+* *``PlaylistShow`` 
+
+* ``/playlist/new`` 
+* *``PlaylistForm``
