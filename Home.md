@@ -1,4 +1,6 @@
-Welcome to the Apple-Music-Clone wiki!
+Welcome to the Cherry Music wiki!
+
+[Cherry Music](https://www.google.com)
 
 - [MVP List](wiki/MVP-List)
 - [Database Schema](wiki/Database-Schema)
