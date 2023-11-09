@@ -19,11 +19,11 @@
 | id             | bigint   | not null                               |
 | user_id        | bigint   | not null                               |
 
-belongs_to :user 
-has_many :songs 
-has_many :artists through: :songs source: :artist 
-has_many :albums through: :songs source: :album
-has_many :playlists 
+* belongs_to :user 
+* has_many :songs 
+* has_many :artists through: :songs source: :artist 
+* has_many :albums through: :songs source: :album
+* has_many :playlists 
 
 ### Songs Table
 
