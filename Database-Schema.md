@@ -1,4 +1,4 @@
-### Users Table
+### ``users`` 
 
 | Column Name    | Type     | Description                            |
 |:--------------:|:--------:|----------------------------------------|
@@ -12,7 +12,7 @@
 
 * ``has_one :library``
 
-### Library Table
+### ``library``
 
 | Column Name    | Type     | Description                            |
 |:--------------:|:--------:|----------------------------------------|
@@ -25,7 +25,7 @@
 * ``has_many :albums through: :songs source: :album``
 * ``has_many :playlists`` 
 
-### Songs Table
+### ``songs``
 
 | Column Name    | Type     | Description                            |
 |:--------------:|:--------:|----------------------------------------|
@@ -42,7 +42,7 @@
 * ``belongs_to  :library``
 
 
-## Artists Table
+### ``artists``
 
 | Column Name| Type  | Description |
 |------------|-------|-------------|
@@ -54,7 +54,7 @@
 * ``has_many :albums`` 
 
 
-### Albums Table
+### ``albums``
 
 | Column Name    | Type     | Description                            |
 |:--------------:|:--------:|----------------------------------------|
@@ -66,7 +66,7 @@
 * ``belongs_to :artist`` 
 * ``has_many :songs`` 
 
-### Playlists Table
+### ``playlists``
 
 | Column Name    | Type     | Description                            |
 |:--------------:|:--------:|----------------------------------------|
@@ -80,7 +80,7 @@
 * ``has_many :songs`` 
 * ``belongs_to :library`` 
 
-### Playlist Songs Table
+### ``playlist_songs``
 
 | Column Name    | Type     | Description                            |
 |:--------------:|:--------:|----------------------------------------|
@@ -91,7 +91,7 @@
 * ``belongs_to :playlist``
 * ``belongs_to :song`` 
 
-### Likes Table
+### ``likes``
 
 | Column Name    | Type     | Description                            |
 |:--------------:|:--------:|----------------------------------------|
