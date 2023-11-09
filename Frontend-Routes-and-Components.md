@@ -13,7 +13,7 @@
 ### /albums/:albumId
 - album show page 
 
-###/login 
+### /login 
 - login modal 
 
 ### /signup 
