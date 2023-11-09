@@ -1,9 +1,9 @@
 * ``/ ``
-* *  ``Splash`` 
+>   ``Splash`` 
 * ``/artists``
-* * ``ArtistsIndex`` 
+>  ``ArtistsIndex`` 
 * ``/songs``
-* * ``SongsIndex`` 
+>  ``SongsIndex`` 
 * ``/albums`` 
 * * ``AlbumsIndex`` 
 * ``/albums/:albumId``
