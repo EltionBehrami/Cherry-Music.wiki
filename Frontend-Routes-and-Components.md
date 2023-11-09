@@ -16,6 +16,6 @@
 * ``/playlists``
      * ``PlaylistIndex``
 * ``/playlist/playlistId`` 
-* * ``PlaylistShow`` 
+     * ``PlaylistShow`` 
 * ``/playlist/new`` 
-* * ``PlaylistForm``
+     * ``PlaylistForm``
