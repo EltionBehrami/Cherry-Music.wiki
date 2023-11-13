@@ -33,8 +33,6 @@
 | title          | string   | not null                               |
 | artist_id      | bigint   | not null                               |
 | album_id       | bigint   |                                        |
-| playlist_id    | bigint   |                                        |
-| library_id     | bigint   |                                        |
 
 * ``belongs_to  :album`` 
 * ``belongs_to  :artist`` 
